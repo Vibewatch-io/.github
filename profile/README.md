@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://vibewatch.io">
-    <img src="./assets/hero.png" alt="Vibewatch. Social listening for web3 teams. Make sure your community is heard, and answered. Beside the words, the Engage reply queue as vibewatch.io illustrates it." width="100%">
+    <img src="./assets/hero.png" alt="Vibewatch. Social listening for Discord, Reddit and X. Give your team a community analyst. Beside the words, a weekly report in Slack as vibewatch.io shows it." width="100%">
   </a>
 
   <br>
@@ -13,9 +13,9 @@
 
 <br>
 
-**Vibewatch reads your Discord, Telegram, X and more, shows which inbound messages need a reply, and writes a weekly report for your whole team.**
+**Vibewatch reads your Discord, Telegram, Reddit, X and more, scores what people say, and writes a weekly report the whole company can read.**
 
-Discord and Telegram coverage comes from inside the servers and channels where your community actually talks. Vibewatch never drafts or posts a reply. Someone on your team writes each one and sends it from their own account.
+Discord and Telegram coverage comes from inside the servers and groups where your community talks. Ask about a release, a bug or a price change from Claude, ChatGPT or Cursor, then read the messages yourself.
 
 <div align="center">
   <br>
